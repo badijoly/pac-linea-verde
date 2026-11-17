@@ -4155,3 +4155,23 @@ function searchBiblioteca(query) {
     }
   });
 }
+
+// Filtrar citas cualitativas en la pestaña de Ventajas Pedagógicas
+function filterVentajasQuotes(category) {
+  const cards = document.querySelectorAll('.quote-card');
+  const buttons = document.querySelectorAll('.quote-filter-btn');
+  buttons.forEach(btn => {
+    if (btn.getAttribute('data-cat') === category) {
+      btn.className = 'quote-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#88C23F] text-slate-950 shadow-sm transition';
+    } else {
+      btn.className = 'quote-filter-btn px-3 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition';
+    }
+  });
+  cards.forEach(card => {
+    if (category === 'all' || card.getAttribute('data-cat') === category) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}

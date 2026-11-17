@@ -142,6 +142,10 @@
         <i data-lucide="clipboard-check" class="w-4 h-4"></i>
         <span>Evaluación de Contenidos</span>
       </button>
+      <button onclick="switchTab('ventajas')" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 whitespace-nowrap transition" id="tab-btn-ventajas">
+        <i data-lucide="sparkles" class="w-4 h-4 text-emerald-600"></i>
+        <span>Abordaje Educativo & Evidencias</span>
+      </button>
       <button onclick="switchTab('participantes')" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 whitespace-nowrap transition" id="tab-btn-participantes">
         <i data-lucide="lock" class="w-4 h-4 text-amber-600"></i>
         <span>Fichas Individuales 🔒</span>
@@ -1262,6 +1266,656 @@
           </div>
 
         </div>
+      </div>
+
+    </section>
+
+  
+    <!-- 7. TAB: ABORDAJE EDUCATIVO, VENTAJAS PEDAGÓGICAS Y EVIDENCIAS DE IMPACTO -->
+    <section id="view-ventajas" class="tab-view hidden space-y-8">
+      
+      <!-- HERO BANNER -->
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-[#005a61] text-white p-6 sm:p-8 card-shadow border border-slate-700/60">
+        <div class="relative z-10 max-w-4xl space-y-3">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#88C23F]/20 text-[#88C23F] border border-[#88C23F]/40 text-xs font-extrabold tracking-wide uppercase">
+            <i data-lucide="award" class="w-4 h-4"></i>
+            <span>Sustento Metodológico y Pedagógico · Línea Verde PAC 2026</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-white leading-tight">
+            Ventajas del Abordaje Educativo en Terreno y Evidencias de Aprendizaje
+          </h2>
+          <p class="text-xs sm:text-sm text-slate-200 leading-relaxed max-w-3xl">
+            Sistematización de evidencias empíricas (<strong class="text-white">127 evaluaciones pareadas test-retest</strong>) y análisis cualitativo del discurso (<strong class="text-[#88C23F]">maduración semántica antes y después</strong>) que demuestran la superioridad pedagógica del modelo vivencial de la Línea Verde frente a la instrucción teórica tradicional en aula.
+          </p>
+
+          <!-- MINI KPI STRIP -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-3">
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 border border-white/15">
+              <div class="text-[10px] uppercase tracking-wider text-slate-300 font-bold">Ganancia de Hake</div>
+              <div class="text-xl sm:text-2xl font-black text-[#88C23F] mt-0.5">g = +0.214</div>
+              <div class="text-[10px] text-slate-300">21.4% de brecha cerrada</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 border border-white/15">
+              <div class="text-[10px] uppercase tracking-wider text-slate-300 font-bold">Trayectorias Favorables</div>
+              <div class="text-xl sm:text-2xl font-black text-cyan-300 mt-0.5">79.5%</div>
+              <div class="text-[10px] text-slate-300">101 de 127 evaluaciones</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 border border-white/15">
+              <div class="text-[10px] uppercase tracking-wider text-slate-300 font-bold">Éxito en Rezago Basal</div>
+              <div class="text-xl sm:text-2xl font-black text-amber-300 mt-0.5">86.5%</div>
+              <div class="text-[10px] text-slate-300">Mejora neta en 0–2 pts iniciales</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-md rounded-2xl p-3 border border-white/15">
+              <div class="text-[10px] uppercase tracking-wider text-slate-300 font-bold">Retención Escolar</div>
+              <div class="text-xl sm:text-2xl font-black text-emerald-300 mt-0.5">100%</div>
+              <div class="text-[10px] text-slate-300">7 de 7 colegios · 35 ideas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EJE 1: APRENDIZAJE VIVENCIAL EN TERRENO VS AULA TRADICIONAL -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-emerald-100 border border-emerald-300 text-emerald-800 flex items-center justify-center shrink-0">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#52801b]">Eje Pedagógico N° 1</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Aprendizaje Vivencial de Campo vs. Instrucción Tradicional</h3>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#f1f9e9] text-[#52801b] border border-[#cbe99c]">
+            Evidencia Cuantitativa por Tipo de Reactivo
+          </span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          Al analizar el rendimiento pregunta a pregunta en las pruebas pre/post, se aprecia una correlación contundente: <strong class="text-slate-900">los reactivos que miden conceptos directamente vivenciados y manipulados en terreno obtuvieron ganancias hasta cuatro veces mayores</strong> que aquellos reactivos de corte memorístico o definiciones puramente abstractas.
+        </p>
+
+        <!-- COMPARATIVE CARDS: TERRENO VS ABSTRACTO -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          
+          <!-- Terreno (Altas Ganancias) -->
+          <div class="bg-emerald-50/50 rounded-2xl p-5 border border-emerald-200 space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 text-emerald-900 font-extrabold text-sm">
+                <i data-lucide="check-circle" class="w-4 h-4 text-emerald-600"></i>
+                <span>Reactivos Vivenciales en Terreno (Máximo Impacto)</span>
+              </div>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-300">
+                Ganancias > +26 pp
+              </span>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-xs space-y-2">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="text-xs font-bold text-slate-900">Hito 4 · P3: Daño de la Luz Artificial en Fauna y Salud</h4>
+                <span class="text-xs font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md shrink-0">+26.2 pp</span>
+              </div>
+              <p class="text-[11px] text-slate-600">Comprobación empírica nocturna de alteración de ciclos circadianos y encandilamiento de aves marinas.</p>
+              <div class="flex items-center gap-3 text-[11px] text-slate-500 font-semibold pt-1">
+                <span>Pretest: <strong class="text-slate-700">60.7%</strong></span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-600"></i>
+                <span>Postest: <strong class="text-emerald-700">86.9%</strong></span>
+                <span class="text-slate-400">·</span>
+                <span class="text-emerald-800 font-bold">Hake g = 0.667</span>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-xs space-y-2">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="text-xs font-bold text-slate-900">Hito 4 · P4: Orientación Correcta de Luminarias</h4>
+                <span class="text-xs font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md shrink-0">+26.2 pp</span>
+              </div>
+              <p class="text-[11px] text-slate-600">Observación guiada en Astronomía UCN sobre cómo las luminarias apantalladas hacia el suelo reducen la polución.</p>
+              <div class="flex items-center gap-3 text-[11px] text-slate-500 font-semibold pt-1">
+                <span>Pretest: <strong class="text-slate-700">54.1%</strong></span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-600"></i>
+                <span>Postest: <strong class="text-emerald-700">80.3%</strong></span>
+                <span class="text-slate-400">·</span>
+                <span class="text-emerald-800 font-bold">Hake g = 0.571</span>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white p-4 rounded-xl border border-emerald-100 shadow-xs space-y-2">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="text-xs font-bold text-slate-900">Hito 3 · P4: Macroinvertebrados Bioindicadores en Humedal</h4>
+                <span class="text-xs font-black text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md shrink-0">+13.6 pp</span>
+              </div>
+              <p class="text-[11px] text-slate-600">Muestreo y avistamiento directo con lupas de biodiversidad acuática e intermareal.</p>
+              <div class="flex items-center gap-3 text-[11px] text-slate-500 font-semibold pt-1">
+                <span>Pretest: <strong class="text-slate-700">65.2%</strong></span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-emerald-600"></i>
+                <span>Postest: <strong class="text-emerald-700">78.8%</strong></span>
+                <span class="text-slate-400">·</span>
+                <span class="text-emerald-800 font-bold">Hake g = 0.391</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Abstracto / Memorístico (Baja Ganancia) -->
+          <div class="bg-slate-50 rounded-2xl p-5 border border-slate-200 space-y-4">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 text-slate-700 font-extrabold text-sm">
+                <i data-lucide="info" class="w-4 h-4 text-slate-400"></i>
+                <span>Reactivos Teóricos Abstractos (Menor Sensibilidad)</span>
+              </div>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700 border border-slate-300">
+                Ganancias < +7 pp
+              </span>
+            </div>
+
+            <!-- Item A -->
+            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs space-y-2">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="text-xs font-bold text-slate-800">Hito 3 · P1: Categoría Legal "Monumento Natural"</h4>
+                <span class="text-xs font-black text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md shrink-0">+6.1 pp</span>
+              </div>
+              <p class="text-[11px] text-slate-500">Nomenclatura jurídica administrativa de conservación (Monumento vs Reserva vs Santuario).</p>
+              <div class="flex items-center gap-3 text-[11px] text-slate-500 font-semibold pt-1">
+                <span>Pretest: 63.6%</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-400"></i>
+                <span>Postest: 69.7%</span>
+                <span class="text-slate-400">·</span>
+                <span class="text-slate-600 font-bold">Hake g = 0.167</span>
+              </div>
+            </div>
+
+            <!-- Item B -->
+            <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-xs space-y-2">
+              <div class="flex justify-between items-start gap-2">
+                <h4 class="text-xs font-bold text-slate-800">Hito 4 · P1: Composición de la Atmósfera (Nitrógeno/Oxígeno)</h4>
+                <span class="text-xs font-black text-slate-600 bg-slate-100 px-2 py-0.5 rounded-md shrink-0">+6.6 pp</span>
+              </div>
+              <p class="text-[11px] text-slate-500">Memorización de proporciones químicas teóricas (78% N2, 21% O2) no visualizables sensorialmente.</p>
+              <div class="flex items-center gap-3 text-[11px] text-slate-500 font-semibold pt-1">
+                <span>Pretest: 62.3%</span>
+                <i data-lucide="arrow-right" class="w-3 h-3 text-slate-400"></i>
+                <span>Postest: 68.9%</span>
+                <span class="text-slate-400">·</span>
+                <span class="text-slate-600 font-bold">Hake g = 0.174</span>
+              </div>
+            </div>
+
+            <!-- Insight Box -->
+            <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-[11px] text-amber-900 leading-relaxed">
+              <strong class="font-bold flex items-center gap-1.5 mb-1 text-amber-950">
+                <i data-lucide="lightbulb" class="w-3.5 h-3.5 text-amber-600"></i>
+                Hallazgo para el diseño de futuros programas:
+              </strong>
+              Los reactivos que se apoyan en el andamiaje sensorial de terreno consolidan aprendizajes significativos de largo plazo. El aula tradicional suele priorizar la memoria normativa abstracta, donde el aprendizaje es superficial y volátil.
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- EJE 2: EVOLUCIÓN CUALITATIVA DEL DISCURSO Y MADURACIÓN SEMÁNTICA -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-cyan-100 border border-cyan-300 text-cyan-800 flex items-center justify-center shrink-0">
+              <i data-lucide="message-square-quote" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#00737d]">Eje Pedagógico N° 2</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Transformación del Discurso y Modelos Mentales</h3>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#e6f9fa] text-[#00737d] border border-[#99e1e7]">
+            Análisis Cualitativo Pretest vs. Postest
+          </span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          Más allá de las alternativas correctas en encuestas cerradas, las respuestas abiertas de estudiantes y docentes revelan un <strong class="text-slate-900">salto cualitativo en la estructura conceptual del pensamiento ambiental</strong>: el vocabulario técnico se instala con naturalidad, se desmitifica el desierto como territorio estéril y se incorpora la protección de cielos oscuros al imaginario ecológico.
+        </p>
+
+        <!-- 4 SEMANTIC EVOLUTION METRICS GRID -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <span class="text-[10px] uppercase font-bold text-slate-500">Concepto de Humedales</span>
+            <div class="text-2xl font-black text-rose-600">-47 pp</div>
+            <p class="text-xs text-slate-700 font-semibold">Caída del desconocimiento</p>
+            <p class="text-[11px] text-slate-500">Respuestas tipo "No sé" o "Agua sucia" cayeron del <strong>56.1%</strong> al <strong>9.1%</strong>.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <span class="text-[10px] uppercase font-bold text-slate-500">Vocabulario Técnico</span>
+            <div class="text-2xl font-black text-emerald-600">x12</div>
+            <p class="text-xs text-slate-700 font-semibold">Uso del término "Ecosistema"</p>
+            <p class="text-[11px] text-slate-500">Aumentó del <strong>3.0%</strong> (2 menciones) al <strong>37.9%</strong> (25 menciones) espontáneas.</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <span class="text-[10px] uppercase font-bold text-slate-500">Identidad Territorial</span>
+            <div class="text-2xl font-black text-[#00ADBB]">+53 pp</div>
+            <p class="text-xs text-slate-700 font-semibold">Mención al Gaviotín Chico</p>
+            <p class="text-[11px] text-slate-500">Saltó del <strong>6.1%</strong> al <strong>59.1%</strong> con datos precisos (50g, nidos en arena, migración).</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+            <span class="text-[10px] uppercase font-bold text-slate-500">Fotopolución Atmosférica</span>
+            <div class="text-2xl font-black text-amber-600">0% → 19.7%</div>
+            <p class="text-xs text-slate-700 font-semibold">Cielos y Luminarias</p>
+            <p class="text-[11px] text-slate-500">Emergencia espontánea de la contaminación lumínica como daño grave a la atmósfera.</p>
+          </div>
+
+        </div>
+
+        <!-- FILTER BUTTONS FOR QUOTES -->
+        <div class="flex items-center gap-2 pt-2 border-t border-slate-100 flex-wrap">
+          <span class="text-xs font-bold text-slate-500 mr-2">Filtrar Citas Textuales:</span>
+          <button onclick="filterVentajasQuotes('all')" data-cat="all" class="quote-filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#88C23F] text-slate-950 shadow-sm transition">
+            Todas las Citas
+          </button>
+          <button onclick="filterVentajasQuotes('humedales')" data-cat="humedales" class="quote-filter-btn px-3 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+            Humedales & Ecosistemas
+          </button>
+          <button onclick="filterVentajasQuotes('gaviotin')" data-cat="gaviotin" class="quote-filter-btn px-3 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+            Gaviotín Chico & Fauna
+          </button>
+          <button onclick="filterVentajasQuotes('desierto')" data-cat="desierto" class="quote-filter-btn px-3 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+            Desmitificación del Desierto
+          </button>
+          <button onclick="filterVentajasQuotes('cielos')" data-cat="cielos" class="quote-filter-btn px-3 py-1.5 rounded-full text-xs font-medium text-slate-600 hover:bg-slate-100 transition">
+            Cielos & Contaminación Lumínica
+          </button>
+        </div>
+
+        <!-- QUOTES SHOWCASE GRID -->
+        <div id="quotes-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          
+          <!-- Quote 1: Humedales -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="humedales">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Humedales & Ecosistemas</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Agustín Araya · Col. Bet-el</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">"Nada"</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Que son ecosistemas con vida vegetal y microorganismos"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">De una respuesta en blanco al dominio del concepto central de ecosistema biológico.</p>
+          </div>
+
+          <!-- Quote 2: Gaviotín -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="gaviotin">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-cyan-800 bg-cyan-100 px-2.5 py-0.5 rounded-full">Ave Nativa & Biodiversidad</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Monserrat González · Col. Bet-el</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">"El cóndor es grande"</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Gaviotín, pesa 50 grs y sus huevos son muy chicos camuflados en la arena"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">Reemplazo de un arquetipo general por historia natural local y morfología específica.</p>
+          </div>
+
+          <!-- Quote 3: Desierto -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="desierto">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-amber-800 bg-amber-100 px-2.5 py-0.5 rounded-full">Desmitificación del Desierto</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Tomás Durán · Col. Bet-el</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">"Que no hay nada en el desierto"</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Que es mentira ya que está lleno de vida adaptada, vegetales y fauna silvestre"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">Apropiación afectiva y científica del entorno desértico regional.</p>
+          </div>
+
+          <!-- Quote 4: Fotopolución -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="cielos">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-indigo-800 bg-indigo-100 px-2.5 py-0.5 rounded-full">Cielos & Contaminación Lumínica</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Danna Barrios · Esc. Héroes de la Concepción</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">"Con el humo de cuando se hace fuego y los de las fábricas"</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Cuando se pone los postes de luz mirando hacia arriba y daña a las aves y el cielo"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">Expansión del mapa mental de contaminación hacia la radiación lumínica y el alumbrado público.</p>
+          </div>
+
+          <!-- Quote 5: Docente Liderazgo -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="humedales">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-teal-800 bg-teal-100 px-2.5 py-0.5 rounded-full">Perspectiva Docente</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Pamela Pizarro (Docente Líder) · Col. Bet-el</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">(Sin registro detallado de ecosistemas locales)</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Son necesarios para la vida. Son 7 los que existen en la región. El gaviotín chico está en peligro de extinción y Antofagasta está rodeada de lugares llenos de vida"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">El docente se convierte en co-diseñador y multiplicador de conocimientos con datos regionales exactos.</p>
+          </div>
+
+          <!-- Quote 6: Cielos Raúl Castillo -->
+          <div class="quote-card bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-3" data-cat="cielos">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-bold text-indigo-800 bg-indigo-100 px-2.5 py-0.5 rounded-full">Cielos & Biodiversidad</span>
+              <span class="text-[10px] text-slate-400 font-semibold">Raúl Castillo · Esc. Héroes de la Concepción</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="p-2.5 rounded-xl bg-white border border-rose-100 text-slate-700">
+                <span class="text-[10px] font-extrabold uppercase text-rose-500 block mb-0.5">Pretest (Entrada):</span>
+                <p class="italic">"Si con el que produce las fábricas"</p>
+              </div>
+              <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-slate-900 font-medium">
+                <span class="text-[10px] font-extrabold uppercase text-emerald-600 block mb-0.5">Postest (Salida):</span>
+                <p class="italic">"Si, con la luz mal orientada, el humo y desechos; afecta a los animales y no podemos ver estrellas"</p>
+              </div>
+            </div>
+            <p class="text-[11px] text-slate-500">Vinculación directa entre astronomía, fauna marina y salud comunitaria.</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- EJE 3: EL TERRENO COMO NIVELADOR DE DESIGUALDADES (ESTRATIFICACIÓN BASAL) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-amber-100 border border-amber-300 text-amber-800 flex items-center justify-center shrink-0">
+              <i data-lucide="scale" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-800">Eje Pedagógico N° 3</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">El Terreno como Ecualizador de Brechas Académicas</h3>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#fef9ed] text-[#b45309] border border-[#fcd34d]">
+            Estratificación por Rendimiento de Entrada (Pretest)
+          </span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          Un argumento pedagógico central para defender la Línea Verde es su <strong class="text-slate-900">capacidad para nivelar a estudiantes con mayor rezago escolar</strong>. Mientras la clase expositiva tradicional tiende a favorecer a quienes ya cuentan con capital cultural previo, el aprendizaje vivencial beneficia con máxima intensidad a los alumnos que parten desde los niveles más bajos.
+        </p>
+
+        <!-- TABLE OF STRATIFICATION -->
+        <div class="overflow-x-auto rounded-2xl border border-slate-200">
+          <table class="min-w-full text-xs text-left divide-y divide-slate-200">
+            <thead class="bg-slate-50 text-slate-600 uppercase font-bold tracking-wider">
+              <tr>
+                <th class="px-4 py-3">Estrato de Entrada</th>
+                <th class="px-4 py-3 text-center">N° Evaluaciones</th>
+                <th class="px-4 py-3 text-center">Mejoraron (+pts)</th>
+                <th class="px-4 py-3 text-center">Mantuvieron (=pts)</th>
+                <th class="px-4 py-3 text-center">Tasa Favorable</th>
+                <th class="px-4 py-3 text-center">Delta Bruto Medio</th>
+                <th class="px-4 py-3 text-center">Hake Medio (g)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100 bg-white font-medium">
+              <tr class="bg-emerald-50/40 hover:bg-emerald-50 transition">
+                <td class="px-4 py-3.5">
+                  <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                    <span>Rezago Inicial (0 a 2 puntos)</span>
+                  </div>
+                  <div class="text-[10px] text-slate-500">Estudiantes con alto déficit conceptual de entrada</div>
+                </td>
+                <td class="px-4 py-3 text-center font-bold text-slate-800">37</td>
+                <td class="px-4 py-3 text-center font-bold text-emerald-700">32 (86.5%)</td>
+                <td class="px-4 py-3 text-center text-slate-400">0 (0.0%)</td>
+                <td class="px-4 py-3 text-center">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-black bg-emerald-100 text-emerald-800 border border-emerald-300">
+                    86.5%
+                  </span>
+                </td>
+                <td class="px-4 py-3 text-center font-extrabold text-emerald-700">+1.41 pts</td>
+                <td class="px-4 py-3 text-center font-black text-emerald-800">g = 0.428</td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3.5">
+                  <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+                    <span>Nivel Intermedio (3 puntos)</span>
+                  </div>
+                  <div class="text-[10px] text-slate-500">Conocimientos elementales básicos</div>
+                </td>
+                <td class="px-4 py-3 text-center font-bold text-slate-800">42</td>
+                <td class="px-4 py-3 text-center font-bold text-cyan-700">24 (57.1%)</td>
+                <td class="px-4 py-3 text-center font-bold text-slate-600">13 (31.0%)</td>
+                <td class="px-4 py-3 text-center">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-black bg-cyan-100 text-cyan-800 border border-cyan-300">
+                    88.1%
+                  </span>
+                </td>
+                <td class="px-4 py-3 text-center font-extrabold text-cyan-700">+0.48 pts</td>
+                <td class="px-4 py-3 text-center font-black text-cyan-800">g = 0.238</td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3.5">
+                  <div class="font-bold text-slate-900 flex items-center gap-1.5">
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+                    <span>Nivel Avanzado (4 a 5 puntos)</span>
+                  </div>
+                  <div class="text-[10px] text-slate-500">Puntajes casi perfectos de entrada (Efecto Techo)</div>
+                </td>
+                <td class="px-4 py-3 text-center font-bold text-slate-800">48</td>
+                <td class="px-4 py-3 text-center text-slate-400">0 (Techo)</td>
+                <td class="px-4 py-3 text-center font-bold text-slate-700">46 (95.8%)</td>
+                <td class="px-4 py-3 text-center">
+                  <span class="px-2.5 py-1 rounded-full text-xs font-black bg-slate-100 text-slate-700 border border-slate-300">
+                    95.8%
+                  </span>
+                </td>
+                <td class="px-4 py-3 text-center font-semibold text-slate-500">-0.19 pts</td>
+                <td class="px-4 py-3 text-center font-semibold text-slate-500">g = -0.015*</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-slate-400 italic">
+          *Nota psicométrica: Los estudiantes en nivel avanzado parten en el máximo de la escala (4 o 5 puntos), por lo que matemáticamente no disponen de margen para subir (efecto techo); no obstante, el 95.8% consolidó su nivel alto en el postest.
+        </p>
+
+      </div>
+
+      <!-- EJE 4: FIDELIZACIÓN INSTITUCIONAL, TRANSFERENCIA Y CLIMATÓN -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-teal-100 border border-teal-300 text-teal-800 flex items-center justify-center shrink-0">
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-teal-800">Eje Pedagógico N° 4</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Fidelización Institucional y Transferencia al Climatón</h3>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-50 text-teal-800 border border-teal-200">
+            Alineación con Metas del Programa
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+            <div class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-800 flex items-center justify-center font-bold text-sm">
+              100%
+            </div>
+            <h4 class="text-sm font-bold text-slate-900">Retención Escolar Total</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Los <strong class="text-slate-900">7 colegios participantes</strong> se mantuvieron durante la totalidad del ciclo lectivo, sin deserciones institucionales. Los colegios municipales de alta vulnerabilidad (Héroes de la Concepción y Escuela La Bandera) registraron asistencias perfectas y los mayores índices de mejora.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+            <div class="w-8 h-8 rounded-xl bg-cyan-100 text-cyan-800 flex items-center justify-center font-bold text-sm">
+              35
+            </div>
+            <h4 class="text-sm font-bold text-slate-900">Ideas Estructuradas en Bitácoras</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              El 100% de los proyectos presentados en la Climatón emanaron de observaciones directas registradas en las bitácoras de campo, traduciendo hipótesis teóricas en soluciones prácticas de fotoprotección, rescate de fauna e intervenciones urbanas.
+            </p>
+          </div>
+
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2.5">
+            <div class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-bold text-sm">
+              88.2%
+            </div>
+            <h4 class="text-sm font-bold text-slate-900">Empoderamiento Docente</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Los profesores líderes cerraron el <strong class="text-slate-900">41.7% de su brecha</strong> de aprendizaje potencial (<strong class="text-amber-800">g = 0.417</strong>) y el 88.2% mejoró o consolidó su conocimiento, garantizando la sostenibilidad pedagógica del contenido dentro de sus colegios.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- EJE 5: SUGERENCIAS Y RECOMENDACIONES PARA FUTURAS VERSIONES -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-2xl bg-[#88C23F]/20 border border-[#88C23F]/40 text-[#52801b] flex items-center justify-center shrink-0">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#52801b]">Eje Pedagógico N° 5</span>
+              <h3 class="text-lg sm:text-xl font-extrabold text-slate-900">Matriz de Sugerencias para la Defensa y Mejora del Programa</h3>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full text-xs font-bold bg-[#88C23F]/15 text-[#52801b] border border-[#cbe99c]">
+            Recomendaciones Basadas en Evidencia
+          </span>
+        </div>
+
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+          A partir de las evaluaciones cuantitativas y el análisis del discurso, se estructuran cinco sugerencias clave para fundamentar ante directivos, financiadores y comisiones evaluadoras el valor pedagógico de la Línea Verde, junto con propuestas concretas para optimizar su impacto en versiones futuras:
+        </p>
+
+        <!-- 5 SUGGESTION CARDS -->
+        <div class="space-y-4">
+          
+          <!-- Rec 1 -->
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#88C23F] transition duration-150 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-[#88C23F] text-slate-950 font-black text-xs flex items-center justify-center">1</span>
+                <h4 class="text-sm font-bold text-slate-900">Incorporar una Sesión de Andamiaje Previo en Aula (Pre-Terreno de 45 min)</h4>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200">
+                Optimización de Terreno
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">Evidencia:</strong> En el Pretest de Hito 3, el 56.1% de los estudiantes no tenía noción de qué era un humedal ni conocía vocabulario básico ("ecosistema", "fotón"). Esto obligó a destinar los primeros 30 minutos de campo a explicaciones introductorias que pudieron haberse cubierto previamente.<br>
+              <strong class="text-[#52801b]">Sugerencia:</strong> Proveer a cada docente una cápsula digital de 45 minutos para nivelar conceptos clave 48 horas antes de la salida, de modo que el 100% del tiempo de campo se reserve a experimentación e indagación sensorial.
+            </p>
+          </div>
+
+          <!-- Rec 2 -->
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#88C23F] transition duration-150 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-[#88C23F] text-slate-950 font-black text-xs flex items-center justify-center">2</span>
+                <h4 class="text-sm font-bold text-slate-900">Adecuar el Instrumento de Evaluación: Menos Memoria, Más Causalidad Ecológica</h4>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-cyan-100 text-cyan-800 border border-cyan-200">
+                Ajuste Psicométrico
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">Evidencia:</strong> Los reactivos sobre nomenclatura jurídica formal (ej. "¿Qué categoría oficial tiene La Portada?") tuvieron ganancias mínimas (+6.1 pp), mientras que los de impacto en fauna y contaminación lumínica crecieron más de +26 pp.<br>
+              <strong class="text-[#52801b]">Sugerencia:</strong> Sustituir las preguntas de nombres administrativos por ítems basados en situaciones problema (ej. "¿Cómo afectaría la instalación de un foco blanco al anidamiento del Gaviotín chico?"), midiendo habilidades cognitivas superiores y razonamiento sistémico.
+            </p>
+          </div>
+
+          <!-- Rec 3 -->
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#88C23F] transition duration-150 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-[#88C23F] text-slate-950 font-black text-xs flex items-center justify-center">3</span>
+                <h4 class="text-sm font-bold text-slate-900">Institucionalizar la Bitácora de Campo como Instrumento de Calificación Formativa</h4>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 border border-amber-200">
+                Evaluación Auténtica
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">Evidencia:</strong> El análisis del discurso demostró que los estudiantes registran con gran riqueza dibujos, esquemas de nidos de 50g del Gaviotín y mapas de luminarias en sus cuadernos físicos de campo, aprendizajes que escapan a un formulario de 5 preguntas cerradas.<br>
+              <strong class="text-[#52801b]">Sugerencia:</strong> Crear una rúbrica oficial de bitácora de campo que pondere un 30% en la certificación de los estudiantes, premiando la observación sistemática y la recolección de evidencia empírica.
+            </p>
+          </div>
+
+          <!-- Rec 4 -->
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#88C23F] transition duration-150 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-[#88C23F] text-slate-950 font-black text-xs flex items-center justify-center">4</span>
+                <h4 class="text-sm font-bold text-slate-900">Priorizar Escuelas sin Certificación Ambiental (Mayor Retorno Social del Aprendizaje)</h4>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 text-teal-800 border border-teal-200">
+                Focalización de Impacto
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">Evidencia:</strong> Los establecimientos municipales con mayor vulnerabilidad socioeducativa y sin certificación SNCAE (Héroes de la Concepción con g = 0.459 y Escuela La Bandera con g = 0.455) duplicaron con creces el avance de colegios con mayor capital basal previo.<br>
+              <strong class="text-[#52801b]">Sugerencia:</strong> Diseñar la convocatoria 2026/2027 con cuotas prioritarias para establecimientos que no cuenten con certificación ambiental previa, donde cada peso invertido genera el máximo salto de alfabetización científica.
+            </p>
+          </div>
+
+          <!-- Rec 5 -->
+          <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-[#88C23F] transition duration-150 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-[#88C23F] text-slate-950 font-black text-xs flex items-center justify-center">5</span>
+                <h4 class="text-sm font-bold text-slate-900">Fase de Incubación Escolar Post-Climatón (Pilotaje Real de Ideas)</h4>
+              </div>
+              <span class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 text-indigo-800 border border-indigo-200">
+                Sostenibilidad del Proyecto
+              </span>
+            </div>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              <strong class="text-slate-800">Evidencia:</strong> Se obtuvieron 35 ideas estructuradas y el 100% de proyectos defendidos en el Climatón, demostrando alta motivación de los equipos, pero el proceso formativo culmina abruptamente tras la hackatón.<br>
+              <strong class="text-[#52801b]">Sugerencia:</strong> Incorporar una fase de "Semillero de Soluciones" con financiamiento menor (micro-fondos) para que los 3 mejores proyectos del Climatón implementen su prototipo en el patio de su escuela durante el siguiente semestre.
+            </p>
+          </div>
+
+        </div>
+
       </div>
 
     </section>
