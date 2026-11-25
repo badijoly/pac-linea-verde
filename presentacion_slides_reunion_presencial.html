@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Presentación PAC 2026 · Métricas de Aprendizaje e Impacto en Terreno</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #1a202c;
+      color: #0f172a;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+    .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .slide-viewport {
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    /* Lienzo 16:9 con fondo cálido limpio de alta legibilidad (sin texturas invasivas) */
+    .slide-container {
+      width: 100%;
+      max-width: 1366px;
+      aspect-ratio: 16 / 9;
+      max-height: 96vh;
+      background-color: #f7f6f2;
+      border-radius: 20px;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.2);
+      position: relative;
+      overflow: hidden;
+      display: none;
+      flex-direction: column;
+      padding: 2.2rem 3.4rem;
+    }
+    .slide-container.active {
+      display: flex;
+      animation: slideIn 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes slideIn {
+      from { opacity: 0; transform: scale(0.99) translateY(4px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+
+    /* Cinta y pancarta de título PAC */
+    .pac-ribbon-tag {
+      background-color: #4a6c23;
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 0.35rem 1.6rem;
+      border-radius: 4px;
+      display: inline-block;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+      transform: translateY(6px);
+      z-index: 10;
+      position: relative;
+    }
+    .pac-banner-title {
+      background: linear-gradient(180deg, #dfa32b 0%, #cf9321 100%);
+      color: #082832;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      padding: 0.6rem 2.4rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 14px -2px rgba(184, 126, 21, 0.4), 0 2px 4px rgba(0,0,0,0.08);
+      display: inline-block;
+      border-bottom: 3.5px solid #ab7512;
+      text-align: center;
+    }
+
+    /* Tarjetas principales: 100% opacas, fondo blanco puro, alto contraste y bordes nítidos */
+    .pac-card {
+      background: #ffffff;
+      border: 1.5px solid #dcd7ce;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px -2px rgba(30, 41, 59, 0.07);
+    }
+
+    /* Tarjeta destacada con marco violeta estilo PAC */
+    .pac-photo-frame {
+      background: #ffffff;
+      border: 2.5px solid #8b2fc9;
+      border-radius: 14px;
+      box-shadow: 0 8px 24px -4px rgba(139, 47, 201, 0.22), 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    @media print {
+      body { background: #f7f6f2; overflow: visible; }
+      .slide-viewport { height: auto; display: block; }
+      .slide-container { display: flex !important; page-break-after: always; max-height: none; box-shadow: none; border-radius: 0; width: 100%; height: 100vh; }
+      .nav-controls { display: none !important; }
+    }
+  </style>
+</head>
+<body class="select-none">
+
+  <!-- CONTENEDOR PRINCIPAL -->
+  <div class="slide-viewport">
+
+    <!-- ========================================== -->
+    <!-- SLIDE 1: PORTADA EJECUTIVA                -->
+    <!-- ========================================== -->
+    <div class="slide-container active justify-between" id="slide-1">
+      <!-- HEADER CON LOGO PAC Y RAMA DECORATIVA -->
+      <div class="flex items-start justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="Programa Acción Climática" class="h-16 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="flex items-center gap-2">
+          <svg class="w-14 h-14 text-[#cf9321] opacity-90" viewBox="0 0 100 100" fill="currentColor">
+            <path d="M20,80 Q50,50 85,20 Q80,45 55,65 Q35,78 20,80 Z" opacity="0.8"/>
+            <path d="M50,45 Q70,30 80,15 Q65,30 45,45 Z"/>
+            <path d="M60,35 Q85,25 90,5 Q75,20 55,35 Z"/>
+            <path d="M40,55 Q60,42 70,28 Q55,42 35,55 Z"/>
+            <path d="M30,65 Q50,52 60,38 Q45,52 25,65 Z"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- CENTRO: BANNER PRINCIPAL PAC -->
+      <div class="max-w-4xl mx-auto text-center my-auto z-10">
+        <div class="inline-block">
+          <div class="pac-ribbon-tag">Marco Metodológico de Impacto Pedagógico</div>
+          <br>
+          <div class="pac-banner-title text-3xl sm:text-4xl py-3 px-10 mt-1">
+            Evaluación de Aprendizajes en Terreno
+          </div>
+        </div>
+
+        <p class="mt-6 text-lg sm:text-xl text-[#0f2d37] font-semibold leading-relaxed max-w-3xl mx-auto">
+          Medición pareada sincrónica, analítica multidimensional de trayectoria formativa y enriquecimiento cualitativo con evidencia de terreno.
+        </p>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] flex items-center justify-between text-xs text-[#475569] font-medium z-10">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-[#4a6c23]"></span>
+          <span>Región de Antofagasta · Habilidades Verdes · Verdical</span>
+        </div>
+        <div class="font-mono text-[#082832] font-bold">
+          Validación Técnica PAC 2026
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SLIDE 2: POR QUÉ MEDIR DE FORMA PAREADA   -->
+    <!-- ========================================== -->
+    <div class="slide-container justify-between" id="slide-2">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Fundamento del Instrumento</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            ¿Por qué Medición Pareada Sincrónica?
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">02 / 08</span>
+        </div>
+      </div>
+
+      <!-- CONTENIDO: 2 COLUMNAS AMPLIAS -->
+      <div class="grid grid-cols-2 gap-8 my-auto z-10">
+        <!-- Columna Izquierda: Tradicional -->
+        <div class="pac-card p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Metodología Tradicional</span>
+              <span class="text-xs bg-red-100 text-red-800 font-bold px-2.5 py-0.5 rounded-full">Sesgo Estático</span>
+            </div>
+            <h3 class="text-xl font-bold font-display text-slate-900">Evaluación Única al Final</h3>
+            <ul class="mt-5 space-y-3.5 text-sm text-slate-700 leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-red-600 font-black text-base">✕</span>
+                <span>Mide cuánto sabe el estudiante por su historia escolar y familiar previa, <strong>no lo que aprendió en la actividad</strong>.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-red-600 font-black text-base">✕</span>
+                <span>Premia artificialmente a colegios de mayor capital cultural o nivel socioeconómico de entrada.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-red-600 font-black text-base">✕</span>
+                <span>Incapaz de responder cuál fue el aporte real de la experiencia en terreno.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-5 pt-3.5 border-t border-slate-200 text-xs text-slate-500 italic">
+            Conclusión: Confunde conocimiento previo acumulado con impacto pedagógico del programa.
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Modelo PAC con Marco Violeta -->
+        <div class="pac-photo-frame p-7 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-extrabold uppercase tracking-widest text-[#8b2fc9]">A Solicitud del Mandante</span>
+              <span class="text-xs bg-[#4a6c23] text-white font-bold px-2.5 py-0.5 rounded-full">Teoría de Cambio</span>
+            </div>
+            <h3 class="text-xl font-bold font-display text-[#082832]">Estructurado según la Teoría de Cambio</h3>
+            <ul class="mt-4 space-y-3 text-sm text-slate-800 leading-relaxed">
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#4a6c23] font-black text-base">✓</span>
+                <span><strong>Requerimiento explícito del mandante:</strong> La medición pareada sincrónica responde a la solicitud de verificar con total trazabilidad el impacto formativo directo en cada hito.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#4a6c23] font-black text-base">✓</span>
+                <span><strong>Alineación con la Teoría de Cambio inicial:</strong> El instrumento articula los insumos y experiencias de terreno con los cambios cognitivos inmediatos y el compromiso ambiental esperado.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-[#4a6c23] font-black text-base">✓</span>
+                <span><strong>Diseño pareado sincrónico in situ:</strong> Se evalúa al mismo participante antes de ingresar y al egresar del laboratorio, aislando factores externos o sesgos socioeconómicos previos.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-4 pt-3 border-t border-purple-200 text-xs font-bold text-[#8b2fc9] flex items-center justify-between">
+            <span>Principio rector: Trazabilidad nominal completa (100% PRE y POST pareado).</span>
+            <span class="text-[#4a6c23]">Garantía Metodológica</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Evaluación sincrónica in situ: Hito 3 y Hito 4 en terreno.</span>
+        <span class="font-bold text-[#082832]">Garantía de Validez Interna</span>
+      </div>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- SLIDE 3: CUATRO MÉTRICAS (REDiseño 2x2 DE ALTA LECTURA)  -->
+    
+    <!-- ======================================================== -->
+    <!-- SLIDE 3: FORMATO DEL INSTRUMENTO USADO EN TERRENO         -->
+    <!-- ======================================================== -->
+        <!-- ======================================================== -->
+    <!-- SLIDE 3: FORMATO DEL INSTRUMENTO Y NIVELES TAXONÓMICOS    -->
+    <!-- ======================================================== -->
+    <div class="slide-container justify-between" id="slide-3">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-11 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Formato de Evaluación en Terreno</div>
+          <br>
+          <div class="pac-banner-title text-lg py-1.5 px-7">
+            Estructura del Instrumento y Niveles Taxonómicos
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">03 / 08</span>
+        </div>
+      </div>
+
+      <!-- CONTENIDO: 3 COLUMNAS INTEGRADAS -->
+      <div class="my-auto z-10 space-y-2.5">
+        <!-- Sub-banner del instrumento oficial -->
+        <div class="pac-card px-4 py-1.5 flex items-center justify-between bg-white border-[#cfc9bc]">
+          <div>
+            <span class="text-[10px] font-extrabold text-[#4a6c23] uppercase tracking-wider">Hito Línea Verde · Cielos y Atmósfera:</span>
+            <strong class="text-xs font-bold font-display text-[#082832] ml-1">Encuesta Visita UCN — "Proteger nuestro escudo invisible"</strong>
+          </div>
+          <div class="text-[11px] font-medium bg-amber-50 text-amber-900 border border-amber-200 px-2.5 py-0.5 rounded italic">
+            "Vas a responder este instrumento dos veces: una antes de entrar al laboratorio y otra al salir."
+          </div>
+        </div>
+
+        <!-- 3 Columnas: Reactivos Cerrados, Preguntas Abiertas, y Cuadro Taxonómico -->
+        <div class="grid grid-cols-3 gap-3.5">
+          
+          <!-- Columna 1: Reactivos Cerrados (D1 a D5) -->
+          <div class="pac-card p-3 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-1.5 pb-1 border-b border-slate-100">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#082832]">1. Reactivos Cerrados (D1–D5)</span>
+                <span class="text-[9px] font-bold bg-blue-50 text-blue-800 border border-blue-200 px-1.5 py-0.2 rounded">Opción Múltiple</span>
+              </div>
+              <ul class="space-y-1 text-[11px] text-slate-700 leading-tight">
+                <li class="p-1.5 rounded bg-slate-50 border border-slate-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#082832]">D1. Función atmósfera</strong>
+                    <span class="text-[9px] font-bold text-slate-600 bg-white px-1 rounded border border-slate-200">N1 Recordar</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Regular temperatura y atrapar calor solar vital.</div>
+                </li>
+                <li class="p-1.5 rounded bg-slate-50 border border-slate-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#082832]">D2. Efecto invernadero</strong>
+                    <span class="text-[9px] font-bold text-blue-700 bg-blue-50 px-1 rounded border border-blue-200">N2 Causalidad</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Exceso de gases por actividad antrópica.</div>
+                </li>
+                <li class="p-1.5 rounded bg-slate-50 border border-slate-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#082832]">D3. Oscuridad y fauna</strong>
+                    <span class="text-[9px] font-bold text-emerald-700 bg-emerald-50 px-1 rounded border border-emerald-200">N3 Ecosistémico</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Alteración de ciclos biológicos y biodiversidad.</div>
+                </li>
+                <li class="p-1.5 rounded bg-slate-50 border border-slate-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#082832]">D4. Cielos y ciencia</strong>
+                    <span class="text-[9px] font-bold text-blue-700 bg-blue-50 px-1 rounded border border-blue-200">N2 Amenaza</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Luz dispersa como barrera para telescopios.</div>
+                </li>
+                <li class="p-1.5 rounded bg-slate-50 border border-slate-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#082832]">D5. Iluminación limpia</strong>
+                    <span class="text-[9px] font-bold text-emerald-700 bg-emerald-50 px-1 rounded border border-emerald-200">N3 Mitigación</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Luminarias con haz hacia el suelo.</div>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-2 pt-1 border-t border-slate-200 text-[10px] font-bold text-[#4a6c23] text-center bg-emerald-50/60 py-0.5 rounded">
+              Sustenta: Puntaje Bruto · Delta (Δ) · Hake (g)
+            </div>
+          </div>
+
+          <!-- Columna 2: Preguntas Abiertas (D6 a D8) -->
+          <div class="pac-photo-frame p-3 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-1.5 pb-1 border-b border-purple-100">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#8b2fc9]">2. Preguntas Abiertas (D6–D8)</span>
+                <span class="text-[9px] font-bold bg-purple-50 text-purple-800 border border-purple-200 px-1.5 py-0.2 rounded">Texto Abierto</span>
+              </div>
+              <ul class="space-y-1.5 text-[11px] text-slate-700 leading-tight">
+                <li class="p-1.5 rounded bg-purple-50/40 border border-purple-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#8b2fc9]">D6. Salud planetaria</strong>
+                    <span class="text-[9px] font-bold text-purple-700 bg-purple-50 px-1 rounded border border-purple-200">N4 Sistémico</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Conexión de la atmósfera con el equilibrio global y la vida.</div>
+                </li>
+                <li class="p-1.5 rounded bg-purple-50/40 border border-purple-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#8b2fc9]">D7. Daño antrópico</strong>
+                    <span class="text-[9px] font-bold text-purple-700 bg-purple-50 px-1 rounded border border-purple-200">N4 Crítico</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Conciencia del impacto humano y alteración climática.</div>
+                </li>
+                <li class="p-1.5 rounded bg-purple-50/40 border border-purple-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#8b2fc9]">D7b. Cuidar los cielos</strong>
+                    <span class="text-[9px] font-bold text-purple-700 bg-purple-50 px-1 rounded border border-purple-200">N4 Valoración</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">Argumentación sobre el valor ecológico y astronómico.</div>
+                </li>
+                <li class="p-1.5 rounded bg-purple-50/40 border border-purple-100">
+                  <div class="flex items-center justify-between">
+                    <strong class="text-[#8b2fc9]">D8. Mensaje al mundo</strong>
+                    <span class="text-[9px] font-bold text-amber-800 bg-amber-100 px-1 rounded border border-amber-300">N5 Agencia</span>
+                  </div>
+                  <div class="text-[10.5px] text-slate-600 mt-0.5">"¿Qué contarías de los cielos de Antofagasta?" (Identidad y orgullo).</div>
+                </li>
+              </ul>
+            </div>
+            <div class="mt-2 pt-1 border-t border-purple-200 text-[10px] font-bold text-[#8b2fc9] text-center bg-purple-50/60 py-0.5 rounded">
+              Sustenta: Maduración Semántica y Triangulación
+            </div>
+          </div>
+
+          <!-- Columna 3: Cuadro Extra: Marco Taxonómico y Niveles Cognitivos -->
+          <div class="pac-card p-3 flex flex-col justify-between bg-[#fffefc] border-amber-300/80 shadow-md">
+            <div>
+              <div class="flex items-center justify-between mb-1.5 pb-1 border-b border-amber-200">
+                <span class="text-[11px] font-extrabold uppercase tracking-wider text-amber-900">3. Niveles Taxonómicos</span>
+                <span class="text-[9px] font-bold bg-amber-100 text-amber-900 border border-amber-300 px-1.5 py-0.2 rounded">Bloom & DOK</span>
+              </div>
+              <div class="space-y-1.5 text-[10.5px] leading-tight">
+                <div class="p-1.5 rounded bg-white border border-slate-200">
+                  <div class="font-bold text-[#082832] flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-slate-500"></span>
+                    <span>Nivel 1: Literal / Fáctico (D1)</span>
+                  </div>
+                  <p class="text-slate-600 mt-0.5">Recuerdo y definición de hechos físicos y funciones de la atmósfera sin inferencia.</p>
+                </div>
+                <div class="p-1.5 rounded bg-white border border-blue-200">
+                  <div class="font-bold text-blue-900 flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-blue-600"></span>
+                    <span>Nivel 2: Causal / Mecanismos (D2, D4)</span>
+                  </div>
+                  <p class="text-slate-600 mt-0.5">Comprensión de causas y consecuencias del calentamiento global y la polución lumínica.</p>
+                </div>
+                <div class="p-1.5 rounded bg-white border border-emerald-200">
+                  <div class="font-bold text-emerald-900 flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <span>Nivel 3: Relacional / Solución (D3, D5)</span>
+                  </div>
+                  <p class="text-slate-600 mt-0.5">Conexión ecosistémica de especies y propuesta de mitigación técnica concreta.</p>
+                </div>
+                <div class="p-1.5 rounded bg-white border border-purple-200">
+                  <div class="font-bold text-purple-900 flex items-center gap-1">
+                    <span class="w-2 h-2 rounded-full bg-[#8b2fc9]"></span>
+                    <span>Nivel 4–5: Pensamiento Crítico y Agencia (D6–D8)</span>
+                  </div>
+                  <p class="text-slate-600 mt-0.5">Juicio ético sobre daño humano, sentido de pertenencia y compromiso como agente de cambio.</p>
+                </div>
+              </div>
+            </div>
+            <div class="mt-2 pt-1 border-t border-amber-200 text-[10px] font-bold text-amber-900 text-center bg-amber-50 py-0.5 rounded">
+              Alineación: Teoría de Cambio (Dato → Acción)
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-2 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Fuente: Instrumento Oficial Hito 1 Línea Verde (Visita UCN / Cielos y Atmósfera).</span>
+        <span class="font-bold text-[#4a6c23]">Taxonomía Pedagógica y Trazabilidad Cognitiva</span>
+      </div>
+    </div>
+
+
+    <div class="slide-container justify-between" id="slide-4">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Modelo Analítico Integral</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            Cuatro Métricas de Trayectoria Formativa
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">04 / 08</span>
+        </div>
+      </div>
+
+      <!-- CUADRÍCULA 2x2 AMPLIA Y LEGIBLE -->
+      <div class="grid grid-cols-2 gap-5 my-auto z-10">
+        
+        <!-- Métrica 1 -->
+        <div class="pac-card p-5.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-[#4a6c23] text-white flex items-center justify-center font-black text-xs">1</span>
+                <h4 class="font-bold font-display text-base text-[#082832]">Puntaje y % Homologado</h4>
+              </div>
+              <span class="text-xs font-mono font-bold text-[#4a6c23] bg-emerald-50 px-2.5 py-1 rounded border border-emerald-200">
+                0 a 5 pts · 0% a 100%
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 font-semibold uppercase tracking-wider mt-2">¿Qué pregunta responde?</p>
+            <p class="text-sm text-slate-800 font-medium mt-1 leading-snug">
+              ¿Dónde se ubica el nivel basal de conocimiento en cada momento formativo?
+            </p>
+          </div>
+          <div class="mt-3.5 pt-2.5 border-t border-slate-200 text-xs text-[#4a6c23] font-bold flex items-center gap-1.5">
+            <span>Bondad:</span> <span class="font-medium text-slate-700">Permite equiparar instrumentos de 5 preguntas (Línea Verde) y 3 preguntas (Línea Azul).</span>
+          </div>
+        </div>
+
+        <!-- Métrica 2 -->
+        <div class="pac-card p-5.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-[#082832] text-white flex items-center justify-center font-black text-xs">2</span>
+                <h4 class="font-bold font-display text-base text-[#082832]">Delta Absoluto (Δ)</h4>
+              </div>
+              <span class="text-xs font-mono font-bold text-[#082832] bg-blue-50 px-2.5 py-1 rounded border border-blue-200">
+                Δ = POST - PRE
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 font-semibold uppercase tracking-wider mt-2">¿Qué pregunta responde?</p>
+            <p class="text-sm text-slate-800 font-medium mt-1 leading-snug">
+              ¿Cuántos puntos o porcentaje neto aumentó el promedio del grupo evaluado?
+            </p>
+          </div>
+          <div class="mt-3.5 pt-2.5 border-t border-slate-200 text-xs text-[#082832] font-bold flex items-center gap-1.5">
+            <span>Bondad:</span> <span class="font-medium text-slate-700">Métrica intuitiva y transparente para rendición de cuentas institucionales.</span>
+          </div>
+        </div>
+
+        <!-- Métrica 3 -->
+        <div class="pac-card p-5.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-[#dfa32b] text-[#082832] flex items-center justify-center font-black text-xs">3</span>
+                <h4 class="font-bold font-display text-base text-[#082832]">Estados de Transición</h4>
+              </div>
+              <span class="text-xs font-mono font-bold text-[#925f0a] bg-amber-50 px-2.5 py-1 rounded border border-amber-200">
+                Mejoró · Mantuvo · Retr.
+              </span>
+            </div>
+            <p class="text-xs text-slate-500 font-semibold uppercase tracking-wider mt-2">¿Qué pregunta responde?</p>
+            <p class="text-sm text-slate-800 font-medium mt-1 leading-snug">
+              ¿Cuál fue la trayectoria individual de cada estudiante sin ocultarse en promedios?
+            </p>
+          </div>
+          <div class="mt-3.5 pt-2.5 border-t border-slate-200 text-xs text-[#925f0a] font-bold flex items-center gap-1.5">
+            <span>Bondad:</span> <span class="font-medium text-slate-700">Aísla el efecto techo y sustenta la Tasa Favorable del programa sin sesgo.</span>
+          </div>
+        </div>
+
+        <!-- Métrica 4: Marco Violeta -->
+        <div class="pac-photo-frame p-5.5 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <div class="flex items-center gap-2.5">
+                <span class="w-7 h-7 rounded-lg bg-[#8b2fc9] text-white flex items-center justify-center font-black text-xs">4</span>
+                <h4 class="font-bold font-display text-base text-[#8b2fc9]">Ganancia de Hake (g)</h4>
+              </div>
+              <span class="text-xs font-mono font-bold text-[#8b2fc9] bg-purple-50 px-2.5 py-1 rounded border border-purple-200">
+                g = (Post-Pre)/(100-Pre)
+              </span>
+            </div>
+            <p class="text-xs text-purple-700 font-semibold uppercase tracking-wider mt-2">¿Qué pregunta responde?</p>
+            <p class="text-sm text-slate-900 font-medium mt-1 leading-snug">
+              ¿Qué fracción de la brecha potencial pendiente por aprender se logró cerrar?
+            </p>
+          </div>
+          <div class="mt-3.5 pt-2.5 border-t border-purple-200 text-xs text-[#8b2fc9] font-bold flex items-center gap-1.5">
+            <span>Bondad:</span> <span class="font-medium text-slate-700">Estándar psicométrico internacional que compara grupos equitativamente.</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Articulación: exactitud aritmética + sensibilidad individual + validez psicométrica.</span>
+        <span class="font-bold text-[#082832]">Modelo Multidimensional Completo</span>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SLIDE 4: EL EFECTO TECHO Y LA MEJORA REAL -->
+    <!-- ========================================== -->
+    <div class="slide-container justify-between" id="slide-5">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Aclaración Metodológica Clave</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            El Efecto Techo y la Tasa de Mejora Real
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">05 / 08</span>
+        </div>
+      </div>
+
+      <!-- 3 CAJAS AMPLIAS Y LEGIBLES -->
+      <div class="grid grid-cols-3 gap-6 my-auto z-10">
+        <!-- Caja 1 -->
+        <div class="pac-card p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Diagnóstico de Entrada</span>
+            <div class="text-4xl font-black font-display text-[#082832] mt-2">32.7%</div>
+            <div class="text-sm font-bold text-slate-900 mt-1">Estudiantes con Nivel Alto (PRE)</div>
+            <p class="text-sm text-slate-700 mt-3 leading-relaxed">
+              36 de 110 estudiantes de la Línea Verde ya dominaban los conceptos basales al ingresar (4 o 5 puntos de 5.0).
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs font-bold text-amber-800">
+            Imposibilidad matemática de subir a 6/5.
+          </div>
+        </div>
+
+        <!-- Caja 2 -->
+        <div class="pac-card p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Población Docente</span>
+            <div class="text-4xl font-black font-display text-[#082832] mt-2">62.5%</div>
+            <div class="text-sm font-bold text-slate-900 mt-1">Profesores Líderes al Tope (PRE)</div>
+            <p class="text-sm text-slate-700 mt-3 leading-relaxed">
+              10 de 16 docentes obtuvieron nota máxima de entrada. Su rol en terreno fue modelar y guiar el aprendizaje.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs font-bold text-[#082832]">
+            Rol formativo de liderazgo activo.
+          </div>
+        </div>
+
+        <!-- Caja 3: Marco Violeta -->
+        <div class="pac-photo-frame p-6 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-extrabold uppercase tracking-wider text-[#8b2fc9]">La Conciliación Numérica</span>
+            <div class="text-4xl font-black font-display text-[#8b2fc9] mt-2">67.6% ≈ 68%</div>
+            <div class="text-sm font-bold text-[#082832] mt-1">Tasa de Mejora Efectiva Real</div>
+            <p class="text-sm text-slate-800 mt-3 leading-relaxed">
+              Al aislar a los 36 con efecto techo (110 - 36 = 74), <strong>50 de los 74 estudiantes con margen real aumentaron su puntaje</strong>.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-purple-200 text-xs font-bold text-[#8b2fc9]">
+            En docentes con margen: 66.7% de mejora (4 de 6).
+          </div>
+        </div>
+      </div>
+
+      <!-- BANNER INFERIOR -->
+      <div class="pac-card p-4 flex items-center justify-between text-xs sm:text-sm text-slate-800 z-10">
+        <div>
+          <strong class="text-[#082832]">Tasa Favorable Consolidada (78.2% / 87.3%):</strong> Suma a quienes mejoraron y consolidaron nota alta sin retroceso (86 de 110).
+        </div>
+        <div class="h-4 w-px bg-slate-300 mx-3"></div>
+        <div>
+          <strong class="text-[#4a6c23]">Tasa de Mejora sobre Margen (68%):</strong> Mide estrictamente a los que superaron su propia línea base (50 de 74).
+        </div>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SLIDE 5: GANANCIA DE HAKE                  -->
+    <!-- ========================================== -->
+    <div class="slide-container justify-between" id="slide-6">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Psicometría y Eficacia Formativa</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            Ganancia Normalizada de Hake (g): Justicia Evaluativa
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">06 / 08</span>
+        </div>
+      </div>
+
+      <!-- FÓRMULA Y COMPARATIVA -->
+      <div class="grid grid-cols-12 gap-7 my-auto z-10 items-center">
+        <!-- FÓRMULA EN CARD VIOLETA -->
+        <div class="col-span-5 pac-photo-frame p-7 space-y-4">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-[#8b2fc9] block">Fórmula Oficial (Hake, 1998)</span>
+          <div class="bg-purple-50 p-4 rounded-xl border border-purple-200 text-center font-mono text-lg font-bold text-[#8b2fc9]">
+            g = (POST% - PRE%) / (100% - PRE%)
+          </div>
+          <p class="text-xs sm:text-sm text-slate-800 leading-relaxed">
+            Mide qué porcentaje del aprendizaje que el estudiante <strong>no dominaba al inicio</strong> fue efectivamente adquirido en terreno.
+          </p>
+
+        </div>
+
+        <!-- EJEMPLO COMPARATIVO -->
+        <div class="col-span-7 pac-card p-7 space-y-4">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-slate-500 block">¿Por qué el Delta lineal engaña y Hake hace justicia?</span>
+          
+          <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between">
+            <div>
+              <span class="text-sm font-bold text-slate-900 block">Estudiante A (Línea Base Baja)</span>
+              <span class="text-xs text-slate-600">Entra con 1 acierto (20%) → Sale con 2 aciertos (40%)</span>
+            </div>
+            <div class="text-right">
+              <span class="text-xs font-bold text-slate-700 block font-mono">Δ = +20%</span>
+              <span class="text-xs font-bold text-amber-700 font-mono">g = 0.25 (Baja)</span>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between">
+            <div>
+              <span class="text-sm font-bold text-[#082832] block">Estudiante B (Línea Base Alta)</span>
+              <span class="text-xs text-slate-700">Entra con 4 aciertos (80%) → Sale con 5 aciertos (100%)</span>
+            </div>
+            <div class="text-right">
+              <span class="text-xs font-bold text-[#082832] block font-mono">Δ = +20%</span>
+              <span class="text-xs font-bold text-[#4a6c23] font-mono">g = 1.00 (Máxima)</span>
+            </div>
+          </div>
+
+          <div class="text-xs sm:text-sm text-slate-800 bg-[#f9f8f4] p-3 rounded-xl border border-[#e2ddd3]">
+            <strong>Demostración:</strong> Ambos tuvieron el mismo delta numérico (+20%), pero el Estudiante B cerró el <strong>100% de su brecha restante</strong>. Hake premia con justicia el esfuerzo de excelencia.
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Resultado global del programa: <strong>g = 0.35</strong> (Impacto Educativo Sustantivo).</span>
+        <span class="font-bold text-[#082832]">Estándar de Oro en Educación Experimental</span>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SLIDE 6: MADURACIÓN SEMÁNTICA EN TERRENO  -->
+    <!-- ========================================== -->
+    <div class="slide-container justify-between" id="slide-7">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Enriquecimiento Cualitativo</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            Maduración Semántica y Evidencia Textual
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">07 / 08</span>
+        </div>
+      </div>
+
+      <!-- TABLA DE CITAS PAREADAS CON MARCO VIOLETA -->
+      <div class="pac-photo-frame p-5 my-auto z-10 overflow-hidden">
+        <table class="min-w-full divide-y divide-slate-200 text-xs sm:text-sm">
+          <thead class="bg-[#f2efe9] text-[#082832] font-bold uppercase text-xs">
+            <tr>
+              <th class="py-3 px-4 text-left w-1/4">Dimensión Conceptual</th>
+              <th class="py-3 px-4 text-left w-1/3">Entrada (PRE · Lenguaje Espontáneo)</th>
+              <th class="py-3 px-4 text-left w-1/3">Salida (POST · Concepto Científico)</th>
+              <th class="py-3 px-3 text-center">Salto Cualitativo</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100 leading-relaxed text-slate-800">
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-bold text-[#082832]">Humedal Costero</td>
+              <td class="py-3 px-4 text-slate-600 italic">"Es un pozo con agua sucia y zancudos cerca de la playa."</td>
+              <td class="py-3 px-4 text-[#4a6c23] font-semibold bg-emerald-50/60">"Ecosistema de transición que amortigua mareas y protege aves migratorias como el gaviotín."</td>
+              <td class="py-3 px-3 text-center font-bold text-[#4a6c23] bg-emerald-50">×12 uso de 'ecosistema'</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-bold text-[#082832]">El Desierto de Atacama</td>
+              <td class="py-3 px-4 text-slate-600 italic">"Pura tierra seca donde no vive nada ni sirve para nada."</td>
+              <td class="py-3 px-4 text-[#4a6c23] font-semibold bg-emerald-50/60">"Ecosistema árido muy frágil donde viven plantas y reptiles adaptados que debemos proteger."</td>
+              <td class="py-3 px-3 text-center font-bold text-[#4a6c23] bg-emerald-50">75% defiende su biodiversidad</td>
+            </tr>
+            <tr class="hover:bg-slate-50">
+              <td class="py-3 px-4 font-bold text-[#082832]">Cielos y Polución Lumínica</td>
+              <td class="py-3 px-4 text-slate-600 italic">"Humo y neblina que tapan las estrellas."</td>
+              <td class="py-3 px-4 text-[#4a6c23] font-semibold bg-emerald-50/60">"Contaminación lumínica de postes que apuntan hacia arriba y desorientan a las aves nocturnas."</td>
+              <td class="py-3 px-3 text-center font-bold text-[#4a6c23] bg-emerald-50">0% a 20% mención espontánea</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Fundamento: Zona de Desarrollo Próximo (Vygotsky) y Aprendizaje Significativo (Ausubel).</span>
+        <span class="font-bold text-[#8b2fc9]">Triangulación Cualitativa</span>
+      </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- SLIDE 7: CONCLUSIONES Y SÍNTESIS FINAL     -->
+    <!-- ========================================== -->
+    <div class="slide-container justify-between" id="slide-8">
+      <!-- HEADER -->
+      <div class="flex items-center justify-between z-10">
+        <img src="assets/logo_accion_climatica.png" alt="PAC" class="h-12 object-contain" onerror="this.onerror=null; this.src='datos_evaluacion/Logo Programa Acción Climática.png';">
+        
+        <div class="text-center">
+          <div class="pac-ribbon-tag">Síntesis para la Mesa Evaluadora</div>
+          <br>
+          <div class="pac-banner-title text-xl py-1.5 px-8">
+            Conclusiones del Modelo
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="text-xs font-mono font-bold text-[#4a6c23] bg-white px-3 py-1 rounded-md border border-[#cfc9bc]">08 / 08</span>
+        </div>
+      </div>
+
+      <!-- 3 PILARES AMPLIOS -->
+      <div class="grid grid-cols-3 gap-6 my-auto z-10">
+        <!-- Pilar 1 -->
+        <div class="pac-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-[#4a6c23] text-white flex items-center justify-center font-black text-sm mb-3.5">1</div>
+            <h3 class="text-lg font-bold font-display text-[#082832]">Rigor y Trazabilidad</h3>
+            <p class="text-sm text-slate-700 mt-3 leading-relaxed">
+              Diseño pretest-postest pareado sincrónico que aísla por completo el impacto formativo de cualquier variable externa socioeconómica o de escolaridad regular.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs font-bold text-[#4a6c23]">
+            Trazabilidad nominal y par verificado.
+          </div>
+        </div>
+
+        <!-- Pilar 2: Marco Violeta -->
+        <div class="pac-photo-frame p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-[#8b2fc9] text-white flex items-center justify-center font-black text-sm mb-3.5">2</div>
+            <h3 class="text-lg font-bold font-display text-[#8b2fc9]">Eficacia Demostrada</h3>
+            <p class="text-sm text-slate-800 mt-3 leading-relaxed">
+              Al aislar el efecto techo, el <strong>68% de estudiantes y el 67% de profesores mejoraron su nivel</strong>, alcanzando <strong>Ganancia de Hake g = 0.35</strong> (Impacto Sustantivo).
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-purple-200 text-xs font-bold text-[#8b2fc9]">
+            87.3% Tasa Favorable Global.
+          </div>
+        </div>
+
+        <!-- Pilar 3 -->
+        <div class="pac-card p-6 flex flex-col justify-between">
+          <div>
+            <div class="w-9 h-9 rounded-xl bg-[#dfa32b] text-[#082832] flex items-center justify-center font-black text-sm mb-3.5">3</div>
+            <h3 class="text-lg font-bold font-display text-[#082832]">Apropiación Territorial</h3>
+            <p class="text-sm text-slate-700 mt-3 leading-relaxed">
+              La evidencia cualitativa corrobora que se erradicaron mitos culturales sobre el desierto y humedales, forjando identidad y conciencia climática regional.
+            </p>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-200 text-xs font-bold text-amber-800">
+            Transformación de lenguaje en acción.
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <div class="pt-3 border-t border-[#d8d3c5] text-xs text-[#475569] flex justify-between items-center z-10">
+        <span>Espacio abierto para preguntas, diálogo técnico o revisión de planillas en terreno.</span>
+        <span class="font-bold text-[#4a6c23]">¡Muchas Gracias!</span>
+      </div>
+    </div>
+
+  </div><!-- /.slide-viewport -->
+
+  <!-- BARRA DE NAVEGACIÓN FLOTANTE -->
+  <div class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#082832]/95 backdrop-blur-md border border-[#1b4350] rounded-full px-5 py-2 flex items-center gap-4 text-white shadow-2xl z-50 nav-controls">
+    <button id="btn-prev" class="p-1.5 rounded-full hover:bg-white/15 transition disabled:opacity-30 disabled:hover:bg-transparent" title="Anterior (Flecha Izquierda)">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    
+    <div class="text-xs font-mono font-bold tracking-wider px-2 text-[#dfa32b]">
+      <span id="slide-num">1</span> / <span id="slide-total">8</span>
+    </div>
+
+    <button id="btn-next" class="p-1.5 rounded-full hover:bg-white/15 transition disabled:opacity-30 disabled:hover:bg-transparent" title="Siguiente (Flecha Derecha o Espacio)">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg>
+    </button>
+
+    <div class="h-4 w-px bg-slate-600 mx-1"></div>
+
+    <button id="btn-fullscreen" class="p-1.5 rounded-full hover:bg-white/15 transition text-slate-300 hover:text-white" title="Pantalla Completa (F)">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+    </button>
+  </div>
+
+  <!-- CONTROLADOR JS -->
+  <script>
+    let currentSlide = 1;
+    const totalSlides = 8;
+
+    const elPrev = document.getElementById('btn-prev');
+    const elNext = document.getElementById('btn-next');
+    const elSlideNum = document.getElementById('slide-num');
+    const elFullscreen = document.getElementById('btn-fullscreen');
+
+    function goToSlide(n) {
+      if (n < 1 || n > totalSlides) return;
+      document.querySelectorAll('.slide-container').forEach(el => el.classList.remove('active'));
+      const target = document.getElementById(`slide-${n}`);
+      if (target) {
+        target.classList.add('active');
+        currentSlide = n;
+        elSlideNum.textContent = n;
+        elPrev.disabled = (n === 1);
+        elNext.disabled = (n === totalSlides);
+      }
+    }
+
+    elPrev.addEventListener('click', () => goToSlide(currentSlide - 1));
+    elNext.addEventListener('click', () => goToSlide(currentSlide + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ' || e.key === 'Enter') {
+        goToSlide(currentSlide + 1);
+      } else if (e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'Backspace') {
+        goToSlide(currentSlide - 1);
+      } else if (e.key.toLowerCase() === 'f') {
+        toggleFullscreen();
+      } else if (e.key === 'Home') {
+        goToSlide(1);
+      } else if (e.key === 'End') {
+        goToSlide(totalSlides);
+      }
+    });
+
+    function toggleFullscreen() {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else {
+        if (document.exitFullscreen) document.exitFullscreen();
+      }
+    }
+
+    if (elFullscreen) elFullscreen.addEventListener('click', toggleFullscreen);
+
+    goToSlide(1);
+  </script>
+</body>
+</html>
