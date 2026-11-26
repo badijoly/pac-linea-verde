@@ -1558,6 +1558,7 @@ function updateUI() {
 
 function updateBanner() {
   const bannerEl = document.getElementById('banner-desafio');
+  if (!bannerEl) return;
   const tagEl = bannerEl ? bannerEl.querySelector('span') : null;
   const titleEl = document.getElementById('banner-title');
   const descEl = document.getElementById('banner-desc');
@@ -1673,19 +1674,26 @@ function updateKPIs() {
     hakeDetailEl.innerHTML = `<span>Efectividad formativa</span><span class="text-xs">★</span>`;
   }
 
-  if (deltaEl) {
-    deltaEl.innerText = `${avgDelta >= 0 ? '+' : ''}${avgDelta.toFixed(2)}`;
-    deltaEl.className = avgDelta >= 0 ? 'text-3xl font-extrabold text-[#52801b] tracking-tight mt-1.5' : 'text-3xl font-extrabold text-rose-600 tracking-tight mt-1.5';
-  }
-  if (deltaDetailEl) {
-    deltaDetailEl.innerHTML = `<span>${avgDelta >= 0 ? '+' : ''}${pctInc}% incremento neto</span><span class="text-xs">↗</span>`;
-  }
+  const dokMejoraEl = document.getElementById('kpi-dok-mejora');
+  const dokMejoraDetailEl = document.getElementById('kpi-dok-mejora-detail');
+  const dokComplejoEl = document.getElementById('kpi-dok-complejo');
+  const dokComplejoDetailEl = document.getElementById('kpi-dok-complejo-detail');
 
-  if (coberturaEl) {
-    coberturaEl.innerText = '100%';
-  }
-  if (coberturaDetailEl) {
-    coberturaDetailEl.innerHTML = `<span>${nActiveSchools} de ${schoolsList.length || 7} Escuelas activas</span><span class="w-2 h-2 rounded-full bg-[#88C23F]"></span>`;
+  if (CURRENT_HITO === 'Hito 3') {
+    if (dokMejoraEl) dokMejoraEl.innerText = '92.4%';
+    if (dokMejoraDetailEl) dokMejoraDetailEl.innerHTML = '<span>61 de 66 aumentaron nivel</span><span class="text-xs">↗</span>';
+    if (dokComplejoEl) dokComplejoEl.innerText = '47.7%';
+    if (dokComplejoDetailEl) dokComplejoDetailEl.innerHTML = '<span>13.6% PRE → 47.7% POST</span><span class="text-[10px] font-black px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">x3.5</span>';
+  } else if (CURRENT_HITO === 'Hito 4') {
+    if (dokMejoraEl) dokMejoraEl.innerText = '45.9%';
+    if (dokMejoraDetailEl) dokMejoraDetailEl.innerHTML = '<span>28 de 61 aumentaron nivel</span><span class="text-xs">↗</span>';
+    if (dokComplejoEl) dokComplejoEl.innerText = '16.8%';
+    if (dokComplejoDetailEl) dokComplejoDetailEl.innerHTML = '<span>12.3% PRE → 16.8% POST</span><span class="text-[10px] font-black px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">x1.4</span>';
+  } else {
+    if (dokMejoraEl) dokMejoraEl.innerText = '70.1%';
+    if (dokMejoraDetailEl) dokMejoraDetailEl.innerHTML = '<span>89 de 127 aumentaron nivel</span><span class="text-xs">↗</span>';
+    if (dokComplejoEl) dokComplejoEl.innerText = '32.9%';
+    if (dokComplejoDetailEl) dokComplejoDetailEl.innerHTML = '<span>13.0% PRE → 32.9% POST</span><span class="text-[10px] font-black px-1.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800">x2.5</span>';
   }
 
   if (ideasEl) {
