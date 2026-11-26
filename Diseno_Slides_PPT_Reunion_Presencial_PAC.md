@@ -103,7 +103,7 @@ flowchart LR
     * Caja 3: `Efecto Techo Identificado` (Quien ya sacó 5/5 no puede subir a 6/5).
 * **Bloque Inferior (La Conciliación Numérica Exigida):**
   * Comparación en 2 paneles:
-    * **Tasa Favorable Total (78.2% / 87.3%):** Considera a todos los que consolidaron o mejoraron ($\text{Mejoró} + \text{Mantuvo alto}$).
+    * **Tasa Favorable Total Línea Verde (78.2% estudiantes · 87.5% docentes):** Considera a todos los que consolidaron o mejoraron ($\text{Mejoró} + \text{Mantuvo alto}$).
     * **Tasa de Mejora Efectiva en Sujetos con Margen (68%):** Al restar a los 36 estudiantes con efecto techo, **50 de 74 estudiantes aumentaron efectivamente su nivel ($67.6\% \approx 68\%$)**.
     * **Paridad Docente:** En los profesores con margen de mejora, **el 66.7% aumentó su puntaje**.
 * **Notas del orador (Speech):**
