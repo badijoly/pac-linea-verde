@@ -142,6 +142,10 @@
         <i data-lucide="clipboard-check" class="w-4 h-4"></i>
         <span>Evaluación de Contenidos</span>
       </button>
+      <button onclick="switchTab('dok')" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 whitespace-nowrap transition" id="tab-btn-dok">
+        <i data-lucide="brain-circuit" class="w-4 h-4 text-orange-500"></i>
+        <span>Análisis Cualitativo DOK</span>
+      </button>
       <button onclick="switchTab('ventajas')" class="nav-tab flex items-center gap-2 px-4 py-2 rounded-full text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 whitespace-nowrap transition" id="tab-btn-ventajas">
         <i data-lucide="sparkles" class="w-4 h-4 text-emerald-600"></i>
         <span>Abordaje Educativo & Evidencias</span>
@@ -1916,6 +1920,530 @@
 
         </div>
 
+      </div>
+
+    </section>
+
+    <!-- TAB VIEW: ANÁLISIS CUALITATIVO DOK -->
+    <section id="view-dok" class="tab-view hidden space-y-8">
+      
+      <!-- HERO BANNER -->
+      <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-amber-950 p-6 sm:p-8 text-white shadow-xl border border-slate-700/50">
+        <div class="relative z-10 max-w-4xl space-y-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black bg-orange-500/20 text-orange-300 border border-orange-500/30">
+              <i data-lucide="brain-circuit" class="w-3.5 h-3.5"></i>
+              Norman Webb DOK Framework (1997, 2002)
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
+              Línea Verde Exclusiva · 127 Evaluaciones Pareadas
+            </span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-500/30">
+              Escala Ordinal 0 a 4 Puntos
+            </span>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+            Análisis Cualitativo de Respuestas Abiertas: Profundidad del Conocimiento (DOK)
+          </h2>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Metodología psicométrica aplicada para calificar la estructura del pensamiento, la articulación de causalidad y la apropiación de conceptos ecológicos en las respuestas abiertas de los participantes del Programa Acción Climática 2026.
+          </p>
+
+          <div class="pt-2 flex flex-wrap gap-3">
+            <a href="analisis_dok_linea_verde.csv" download class="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold bg-orange-500 hover:bg-orange-600 text-white shadow-md transition">
+              <i data-lucide="download" class="w-4 h-4"></i>
+              <span>Descargar Base DOK Completa (.CSV)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECCIÓN 1: FUNDAMENTACIÓN TEÓRICA Y EXPLICACIÓN DOK -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-shadow space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-orange-100 border border-orange-200 flex items-center justify-center text-orange-600">
+            <i data-lucide="help-circle" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">¿Qué es el Marco DOK?</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Desarrollado por <strong>Norman L. Webb</strong> (Wisconsin Center for Education Research), el marco de <em>Depth of Knowledge (DOK)</em> evalúa la <strong>demanda cognitiva</strong> y la complejidad requerida para elaborar una respuesta, superando el simple recuento de palabras o la corrección gramatical.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-shadow space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-200 flex items-center justify-center text-emerald-600">
+            <i data-lucide="git-commit" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">¿Por qué usar DOK en el PAC?</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            En educación ambiental vivencial, un estudiante puede no recordar una fecha exacta pero sí comprender la <strong>interdependencia trófica</strong> o el <strong>rol de bioindicador del gaviotín chico</strong>. DOK mide objetivamente el tránsito desde la memorización pasiva hacia la <strong>conciencia sistémica territorial</strong>.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200 card-shadow space-y-3">
+          <div class="w-10 h-10 rounded-xl bg-sky-100 border border-sky-200 flex items-center justify-center text-sky-600">
+            <i data-lucide="check-check" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Validez Metodológica</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Se aplicó un diseño sincrónico pre-post ciego con rúbrica estandarizada sobre <strong>4 preguntas abiertas por hito</strong>. Cada respuesta fue categorizada en una escala ordinal de 0 a 4 puntos con criterios semánticos reproducibles y trazabilidad nominal 100% verificada.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- SECCIÓN 2: CÓMO SE ASIGNARON LOS PUNTAJES (RÚBRICA DE 5 NIVELES 0-4) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div class="border-b border-slate-100 pb-4">
+          <span class="text-[11px] font-black uppercase tracking-wider text-orange-600">Criterio de Evaluación Calibrado</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-1">
+            Rúbrica de Asignación de Puntajes DOK (0 a 4 Puntos)
+          </h3>
+          <p class="text-xs text-slate-500 mt-1">
+            Cada participante respondió 4 preguntas abiertas en el PRE y 4 en el POST. Cada respuesta recibe de 0 a 4 puntos. El índice individual es el promedio aritmético de las 4 preguntas: DOK = (Q₁ + Q₂ + Q₃ + Q₄) / 4.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-4">
+          
+          <!-- NIVEL 0 -->
+          <div class="rounded-2xl p-4 bg-slate-50 border border-slate-200 space-y-2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-slate-200 text-slate-700">0 Puntos</span>
+                <span class="text-slate-400 font-mono text-xs font-bold">Nivel 0</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-sm">Vacío o Desconocimiento</h4>
+              <p class="text-[11px] text-slate-600 mt-1">
+                Respuestas en blanco, monosílabos evasivos, "no sé", "nada" o sin contenido cognitivo alguno.
+              </p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white border border-slate-200 text-[11px] text-slate-500 italic">
+              "Nada", "No sé", "No conozco"
+            </div>
+          </div>
+
+          <!-- DOK 1 -->
+          <div class="rounded-2xl p-4 bg-amber-50/50 border border-amber-200 space-y-2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-amber-100 text-amber-800">1 Punto</span>
+                <span class="text-amber-600 font-mono text-xs font-bold">DOK 1</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-sm">Recuerdo Fáctico</h4>
+              <p class="text-[11px] text-slate-600 mt-1">
+                Nombra elementos fácticos aislados o juicios estéticos sin relación causal ni integración ecológica.
+              </p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white border border-amber-200 text-[11px] text-slate-600 italic">
+              "Agua", "Una paloma", "Porque son bonitos", "Cielo azul"
+            </div>
+          </div>
+
+          <!-- DOK 2 -->
+          <div class="rounded-2xl p-4 bg-blue-50/50 border border-blue-200 space-y-2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-blue-100 text-blue-800">2 Puntos</span>
+                <span class="text-blue-600 font-mono text-xs font-bold">DOK 2</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-sm">Comprensión Conceptual</h4>
+              <p class="text-[11px] text-slate-600 mt-1">
+                Describe funciones biológicas básicas o relaciones lineales directas de causa y efecto.
+              </p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white border border-blue-200 text-[11px] text-slate-600 italic">
+              "Lugar donde hay plantas y animales", "El humo de los autos contamina el aire"
+            </div>
+          </div>
+
+          <!-- DOK 3 -->
+          <div class="rounded-2xl p-4 bg-emerald-50/60 border border-emerald-300 space-y-2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-emerald-100 text-emerald-800">3 Puntos</span>
+                <span class="text-emerald-700 font-mono text-xs font-bold">DOK 3</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-sm">Razonamiento Ecosistémico</h4>
+              <p class="text-[11px] text-slate-600 mt-1">
+                Conecta variables múltiples, argumenta con evidencia territorial y científica (cadenas tróficas, ciclos, fotopolución).
+              </p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-[11px] text-slate-700 font-medium italic">
+              "Ecosistema dulce/salada donde anida el gaviotín chico de 50g", "El 30% de luz hacia arriba altera el ciclo circadiano"
+            </div>
+          </div>
+
+          <!-- DOK 4 -->
+          <div class="rounded-2xl p-4 bg-purple-50/60 border border-purple-300 space-y-2 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-extrabold bg-purple-100 text-purple-800">4 Puntos</span>
+                <span class="text-purple-700 font-mono text-xs font-bold">DOK 4</span>
+              </div>
+              <h4 class="font-bold text-slate-900 text-sm">Pensamiento Extendido</h4>
+              <p class="text-[11px] text-slate-600 mt-1">
+                Síntesis metacognitiva, valoración biocultural, sentido activo de custodia ciudadana y ética intergeneracional.
+              </p>
+            </div>
+            <div class="p-2.5 rounded-xl bg-white border border-purple-200 text-[11px] text-purple-950 font-medium italic">
+              "Reserva biocultural que debemos proteger para el equilibrio planetario y las futuras generaciones"
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- SECCIÓN 3: TABLAS DE RESULTADOS EXACTAS SEGÚN IMÁGENES -->
+      <div class="grid grid-cols-1 xl:grid-cols-2 gap-8 items-start">
+        
+        <!-- TABLA 1: RESULTADOS PARTICULARES POR CADA HITO (IMAGEN 1) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-orange-200 card-shadow space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-[11px] font-black uppercase tracking-wider text-orange-600">Visualización de Evidencia · Hitos</span>
+              <h3 class="text-lg font-extrabold text-slate-900">
+                Resultados Particulares por Cada Hito de la Línea Verde
+              </h3>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-orange-100 text-orange-900 border border-orange-200">
+              Imagen 1
+            </span>
+          </div>
+
+          <!-- TABLA EXACTA IMAGEN 1 -->
+          <div class="overflow-x-auto rounded-xl border-2 border-[#F25C05]">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr class="bg-[#F25C05] text-white">
+                  <th class="py-4 px-4 font-bold border-r border-orange-400/50 w-1/4"></th>
+                  <th class="py-4 px-4 font-extrabold text-center border-r border-orange-400/50 w-1/4 leading-snug">
+                    Hito 3: Humedales y Biodiversidad Costera
+                  </th>
+                  <th class="py-4 px-4 font-extrabold text-center border-r border-orange-400/50 w-1/4 leading-snug">
+                    Hito 4: Cielos y Atmósfera
+                  </th>
+                  <th class="py-4 px-4 font-extrabold text-center w-1/4 leading-snug">
+                    Consolidado Línea Verde
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-orange-200 font-medium text-slate-900">
+                <!-- Fila 1 -->
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-4 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Tasa de Estudiantes que Mejoran
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-bold">
+                    <span class="text-sm sm:text-base font-extrabold text-slate-950">92.4%</span><br>
+                    <span class="text-xs font-semibold text-slate-600">(61 estudiantes)</span>
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-bold">
+                    <span class="text-sm sm:text-base font-extrabold text-slate-950">45.9%</span><br>
+                    <span class="text-xs font-semibold text-slate-600">(28 estudiantes)</span>
+                  </td>
+                  <td class="py-4 px-4 text-center font-bold">
+                    <span class="text-sm sm:text-base font-extrabold text-slate-950">70.1%</span><br>
+                    <span class="text-xs font-semibold text-slate-600">(89 estudiantes)</span>
+                  </td>
+                </tr>
+                <!-- Fila 2 -->
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-4 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Respuestas Nivel 0 (Pre → Post)
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-extrabold text-slate-950">
+                    29.2% → 7.6%
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-extrabold text-slate-950">
+                    28.3% → 17.6%
+                  </td>
+                  <td class="py-4 px-4 text-center font-extrabold text-slate-950">
+                    28.7% → 12.4%
+                  </td>
+                </tr>
+                <!-- Fila 3 -->
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-4 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Pensamiento Complejo DOK 3+4 (Pre → Post)
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-extrabold text-emerald-800">
+                    13.6% → 47.7%
+                  </td>
+                  <td class="py-4 px-4 text-center border-r border-orange-200 font-extrabold text-emerald-800">
+                    12.3% → 16.8%
+                  </td>
+                  <td class="py-4 px-4 text-center font-extrabold text-emerald-800">
+                    13.0% → 32.9%
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="text-[11px] text-slate-500 italic">
+            * Se presentan estrictamente los tres reactivos de desempeño cualitativo definidos para la síntesis ejecutiva.
+          </p>
+        </div>
+
+        <!-- TABLA 2: RENDIMIENTO DOK POR ESTABLECIMIENTO (IMAGEN 2) -->
+        <div class="bg-white rounded-3xl p-6 sm:p-7 border border-orange-200 card-shadow space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-[11px] font-black uppercase tracking-wider text-orange-600">Visualización de Evidencia · Colegios</span>
+              <h3 class="text-lg font-extrabold text-slate-900">
+                Rendimiento DOK por Establecimiento Educativo
+              </h3>
+            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-orange-100 text-orange-900 border border-orange-200">
+              Imagen 2
+            </span>
+          </div>
+
+          <!-- TABLA EXACTA IMAGEN 2 -->
+          <div class="overflow-x-auto rounded-xl border-2 border-[#F25C05]">
+            <table class="w-full text-left text-xs sm:text-sm border-collapse">
+              <thead>
+                <tr class="bg-[#F25C05] text-white">
+                  <th class="py-3.5 px-4 font-bold border-r border-orange-400/50"></th>
+                  <th class="py-3.5 px-4 font-extrabold text-center border-r border-orange-400/50">
+                    Δ DOK
+                  </th>
+                  <th class="py-3.5 px-4 font-extrabold text-center border-r border-orange-400/50">
+                    DOK 0<br><span class="text-xs font-medium">(Pre → Post)</span>
+                  </th>
+                  <th class="py-3.5 px-4 font-extrabold text-center">
+                    DOK 3+4<br><span class="text-xs font-medium">(Pre → Post)</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-orange-200 font-medium text-slate-900">
+                
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Colegio Bet-el
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +1.22
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    38.9% → 2.8%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    8.3% → 50.0%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Liceo Andrés Sabella
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.53
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    25.0% → 7.9%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    13.2% → 27.6%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Escuela Héroes de la Concepción
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.73
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    29.8% → 14.3%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    10.7% → 39.3%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Escuela La Bandera
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.70
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    20.7% → 2.2%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    19.6% → 44.6%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Escuela Presbiteriana
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.54
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    46.1% → 26.3%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    9.2% → 25.0%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Greenhill School
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.32
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    18.1% → 11.1%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    6.9% → 20.8%
+                  </td>
+                </tr>
+
+                <tr class="bg-[#FFF2EA] hover:bg-orange-100/60 transition">
+                  <td class="py-3 px-4 font-bold text-slate-950 border-r border-orange-200">
+                    Escuela Rómulo Peña
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-black text-emerald-700">
+                    +0.31
+                  </td>
+                  <td class="py-3 px-4 text-center border-r border-orange-200 font-bold text-slate-800">
+                    29.2% → 19.4%
+                  </td>
+                  <td class="py-3 px-4 text-center font-bold text-emerald-800">
+                    19.4% → 27.8%
+                  </td>
+                </tr>
+
+              </tbody>
+            </table>
+          </div>
+
+          <p class="text-[11px] text-slate-500 italic">
+            * Conforme a la normalización institucional, "Liceo Andrés Sabella" consolida las cohortes de Hito 3 y Hito 4 del establecimiento (N = 19 pares).
+          </p>
+        </div>
+
+      </div>
+
+      <!-- SECCIÓN 4: CASOS NOMINALES AUDITABLES (EVIDENCIAS DE CAMPO) -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 card-shadow space-y-6">
+        <div>
+          <span class="text-[11px] font-black uppercase tracking-wider text-orange-600">Evidencias Empíricas Verificables</span>
+          <h3 class="text-xl font-extrabold text-slate-900 mt-1">
+            Casos Reales de Transición Cognitiva (Pretest vs. Postest)
+          </h3>
+          <p class="text-xs text-slate-500 mt-1">
+            Muestra de transformaciones cualitativas registradas nominalmente en la base de datos de la Línea Verde.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <!-- CASO 1: HITO 3 -->
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-emerald-50/50 to-white border border-emerald-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Isabella Aguilera Huerta</h4>
+                <p class="text-xs text-slate-500">Escuela Héroes de la Concepción · Hito 3 (Humedales)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-black bg-emerald-100 text-emerald-800 border border-emerald-300">
+                Δ DOK +2.25
+              </span>
+            </div>
+            <div class="space-y-2 text-xs">
+              <div class="p-3 rounded-xl bg-slate-100/70 border border-slate-200">
+                <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Entrada (PRE - DOK 0.50):</span>
+                <p class="text-slate-600"><em>"¿Qué sabes sobre humedales? No sé. ¿Especie de ave? No sé."</em></p>
+              </div>
+              <div class="p-3 rounded-xl bg-emerald-100/40 border border-emerald-200">
+                <span class="text-[10px] font-bold text-emerald-700 uppercase block mb-1">Salida (POST - DOK 2.75):</span>
+                <p class="text-slate-900 font-medium"><em>"Un humedal es un ecosistema de tierra muy mojada. El Gaviotín chico viaja por Ecuador, Perú y Chile para la comida y es de Mejillones."</em></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CASO 2: HITO 4 -->
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-orange-50/50 to-white border border-orange-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Abigail Madariaga Urriola</h4>
+                <p class="text-xs text-slate-500">Escuela Presbiteriana · Hito 4 (Cielos y Atmósfera)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-black bg-orange-100 text-orange-800 border border-orange-300">
+                Δ DOK +2.00
+              </span>
+            </div>
+            <div class="space-y-2 text-xs">
+              <div class="p-3 rounded-xl bg-slate-100/70 border border-slate-200">
+                <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Entrada (PRE - DOK 0.25):</span>
+                <p class="text-slate-600"><em>"¿Por qué cuidar los cielos? No sé. ¿Mensaje a un amigo? Que en la mañana los cielos son muy lindos."</em></p>
+              </div>
+              <div class="p-3 rounded-xl bg-orange-100/40 border border-orange-200">
+                <span class="text-[10px] font-bold text-orange-700 uppercase block mb-1">Salida (POST - DOK 2.25):</span>
+                <p class="text-slate-900 font-medium"><em>"Sí, porque antes a los antepasados lo usaban para saber qué hora es. Cuando alguien prende una luz directamente hacia arriba puede dañar el cielo."</em></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CASO 3: HITO 3 -->
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-emerald-50/50 to-white border border-emerald-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Bajou Villarroel Guzmán</h4>
+                <p class="text-xs text-slate-500">Escuela La Bandera · Hito 3 (Humedales)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-black bg-emerald-100 text-emerald-800 border border-emerald-300">
+                Δ DOK +2.25
+              </span>
+            </div>
+            <div class="space-y-2 text-xs">
+              <div class="p-3 rounded-xl bg-slate-100/70 border border-slate-200">
+                <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Entrada (PRE - DOK 0.50):</span>
+                <p class="text-slate-600"><em>"¿Qué sabes sobre humedales? No sé. ¿Ave de Antofagasta? No sé."</em></p>
+              </div>
+              <div class="p-3 rounded-xl bg-emerald-100/40 border border-emerald-200">
+                <span class="text-[10px] font-bold text-emerald-700 uppercase block mb-1">Salida (POST - DOK 2.75):</span>
+                <p class="text-slate-900 font-medium"><em>"Que son ecosistemas con tierra y mar. El gaviotín chico su distribución es en Chile, Perú y Ecuador."</em></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CASO 4: HITO 4 -->
+          <div class="p-5 rounded-2xl bg-gradient-to-br from-orange-50/50 to-white border border-orange-200 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-bold text-slate-900 text-sm">Benjamin Alexis González Órdenes</h4>
+                <p class="text-xs text-slate-500">Escuela La Bandera · Hito 4 (Cielos y Atmósfera)</p>
+              </div>
+              <span class="px-2.5 py-1 rounded-full text-xs font-black bg-orange-100 text-orange-800 border border-orange-300">
+                Δ DOK +1.50
+              </span>
+            </div>
+            <div class="space-y-2 text-xs">
+              <div class="p-3 rounded-xl bg-slate-100/70 border border-slate-200">
+                <span class="text-[10px] font-bold text-slate-400 uppercase block mb-1">Entrada (PRE - DOK 0.50):</span>
+                <p class="text-slate-600"><em>"¿Por qué cuidar los cielos? Porque tiene oxígeno. ¿Mensaje al amigo? No sé."</em></p>
+              </div>
+              <div class="p-3 rounded-xl bg-orange-100/40 border border-orange-200">
+                <span class="text-[10px] font-bold text-orange-700 uppercase block mb-1">Salida (POST - DOK 2.00):</span>
+                <p class="text-slate-900 font-medium"><em>"Porque es muy importante para la astronomía. Que el 30% de la luz se va al cielo."</em></p>
+              </div>
+            </div>
+          </div>
+
+        </div>
       </div>
 
     </section>
